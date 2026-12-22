@@ -1,0 +1,6 @@
+{
+  "name": "Hill Valley Messages",
+  "description": "High-fidelity 30-screen iOS messaging app prototype featuring a Back to the Future cast, interactive tab and conversation flows, and full-content scroll references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
